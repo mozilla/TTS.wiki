@@ -1,7 +1,7 @@
 # Tensorboard Logging with TTS
-After you start a training, you are able to inspect its progress by using Tensorboard. (Note that you should separately install Tensorboard in advance.)
+After you start training, you are able to inspect its progress by using Tensorboard. (Note that you should separately install Tensorboard in advance.)
 
-If we assume that your output path is ```/my/training/output/path``` in ```config.json```, then you can run Tensorboard by the below command. After that, you can reach Tensorboard from ```localhost:6006``` in your browser.
+If we assume that your output path is ```/my/training/output/path``` in ```config.json```, then you can run Tensorboard by the below command in your terminal. After that, you can reach Tensorboard from ```localhost:6006``` in your browser.
 
 ```tensorboard --logdir=my_run:/my/training/output/path```
 
