@@ -1,7 +1,7 @@
 # Tensorboard Logging with TTS
 TTS provides quite extensive Tensorboard logging.
 * Training and validation loss plots.
-* Attention plots.
+* Attention figures.
 * Training, validation and testing audio samples.
 * Layer wise weight and grad histograms.
 
