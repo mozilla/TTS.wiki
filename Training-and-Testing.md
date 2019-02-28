@@ -20,7 +20,7 @@ Everything you need to set about your model is defined in '''config.json'''. So 
 
 ```python train.py --config_path config.json --restore_path your/model/path.pth.tar```
 
-* **Distributed training (in development):** Following command by default uses all the available GPUs defined by ```CUDA_VISIBLE_DEVICES```.
+* **Distributed training:** Following command by default uses all the available GPUs defined by ```CUDA_VISIBLE_DEVICES```.
 
 ```CUDA_VISIBLE_DEVICES="0,1,2" python distribute.py --config_path config.json```
 
