@@ -1,0 +1,14 @@
+Based on our latest MOS study, TTS is able to achieve on par performance with any other solution. However, it is also shown that the quality of the dataset is the most important part of utilizing TTS. Therefore, it is worth to find a good resource or even record your own dataset, if you like to peak the TTS performance. 
+
+### Models
+* Judy Wave1: Tacotron + WaveRNN
+* Judy Wave2: Tacotron2 + WaveRNN
+* Judy GL1 : Tacotron + Griffin Lim
+* Judy GL2 : Tacotron2 + Griffin Lim
+* MozillaTTS Nancy: Tacotron + Griffin Lim
+* MozillaTTS Nancy2: Tacotron2 + WaveRNN
+* MozillaTTS LJSpeech: Tacotron + GriffinLim
+
+(Judy is an 25 hours long internal dataset)
+
+![](https://discourse-paas-production-content.s3.dualstack.us-east-1.amazonaws.com/optimized/3X/6/4/6428f980e9ec751c248e591460895f7881aec0c6_2_690x394.png)
