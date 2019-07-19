@@ -13,4 +13,6 @@ You can find some pointers under [Dataset](https://github.com/mozilla/TTS/wiki/D
 
 (Judy is an 25 hours long internal dataset)
 
+(.Jofish .Abe and .Janice are real human voices)
+
 ![](https://discourse-paas-production-content.s3.dualstack.us-east-1.amazonaws.com/optimized/3X/6/4/6428f980e9ec751c248e591460895f7881aec0c6_2_690x394.png)
