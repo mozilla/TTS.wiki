@@ -1,3 +1,5 @@
+Make sure you visit [this](https://discourse.mozilla.org/t/custom-voice-tts-not-learning/40897/10) great thread by @aolney, if you are creating your own dataset.
+
 ## TTS Dataset
 TTS requires a dataset with audio files and their corresponding transcripts. The advantage of TTS architecture is that you do not need to align transcriptions with the audio since the model is able to learn the alignment itself. Some of the known open-datasets are given below.
 * [LJSpeech](https://keithito.com/LJ-Speech-Dataset/)
