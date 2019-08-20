@@ -11,3 +11,6 @@
 
 ### German
 Soon...
+
+### Portguese
+[model details](https://github.com/mozilla/TTS/issues/160) by @Edresson
