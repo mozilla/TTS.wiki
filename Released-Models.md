@@ -13,6 +13,12 @@
 | ------------- |:------:|:-----------------:|
 |[Speaker-Encoder-iter25k](https://drive.google.com/open?id=1CwXxwm0qKk2lcPL_4EQDirD8XMyvHIqR)| LibriSpeech | ... | 
 
+#### Simple packaging models (Griffin-Lim only, self contained package). See README.md included with package for usage instructions:
+
+| Model | Dataset |
+| ----- |:-------:|
+|[Tacotron2-iter-260K](https://drive.google.com/file/d/1EzBb6NZA88M2G1kdzodezKS_CTS0bTha/view?usp=sharing)| LJSpeech |
+
 ### German
 Soon...
 
