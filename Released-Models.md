@@ -13,11 +13,20 @@
 | ------------- |:------:|:-----------------:|
 |[Speaker-Encoder-iter25k](https://drive.google.com/open?id=1CwXxwm0qKk2lcPL_4EQDirD8XMyvHIqR)| LibriSpeech | ... | 
 
-#### Simple packaging models (Griffin-Lim only, self contained package). See README.md included with package for usage instructions:
+#### Simple packaging models (Griffin-Lim only, self contained package).
 
-| Model | Dataset |
-| ----- |:-------:|
-|[Tacotron2-iter-260K](https://drive.google.com/file/d/1EzBb6NZA88M2G1kdzodezKS_CTS0bTha/view?usp=sharing)| LJSpeech |
+How to use:
+
+1. Create a fresh virtual environment with Python 3.6
+1. `$ pip install python_package_url_from_table_below`
+1. `$ python -m TTS.server.server`
+1. Open http://localhost:5002
+
+| Model | Dataset | Python package | nginx/uWSGI config files |
+| ----- |:-------:|:--------------:|:------------------------:|
+|Tacotron2-iter-260K| LJSpeech | [TTS-0.0.1+b6b513f-py3-none-any.whl](https://github.com/reuben/TTS/releases/download/t2-ljspeech-mold/TTS-0.0.1+b6b513f-py3-none-any.whl) | [t2-ljspeech-mold-nginx-uwsgi.zip](https://github.com/reuben/TTS/releases/download/t2-ljspeech-mold/t2-ljspeech-mold-nginx-uwsgi.zip)|
+
+The server is a Flask application. For deployment with multiple workers see the nginx/uWSGI config files also linked in the table above.
 
 ### German
 Soon...
