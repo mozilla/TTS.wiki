@@ -13,7 +13,7 @@
 | ------------- |:------:|:-----------------:|
 |[Speaker-Encoder-iter25k](https://drive.google.com/open?id=1CwXxwm0qKk2lcPL_4EQDirD8XMyvHIqR)| LibriSpeech | ... | 
 
-#### Simple packaging models (Griffin-Lim only, self contained package).
+#### Simple packaging - self contained package that runs an HTTP API for a pre-trained TTS model
 
 How to use:
 
