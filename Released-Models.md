@@ -18,7 +18,7 @@
 How to use:
 
 1. Create a fresh virtual environment with Python 3.6
-1. `$ apt-get install espeak libsndfile1 python3-venv`
+1. `$ apt-get install espeak libsndfile1`
 1. `$ pip install python_package_url_from_table_below`
 1. `$ python -m TTS.server.server`
 1. Open http://localhost:5002
