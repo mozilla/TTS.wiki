@@ -2,13 +2,13 @@
 * https://github.com/mozilla/TTS/wiki/Dataset#what-makes-a-good-dataset
 
 ### How can I train my own model?
-0. Check your dataset with notebooks under dataset_analysis. Use [this notebook](https://github.com/mozilla/TTS/blob/master/notebooks/CheckSpectrograms.ipynb) to find right audio processing parameters. The best parameters are the ones with the best GL synthesis.
+0. Check your dataset with notebooks under dataset_analysis. Use [this notebook](https://github.com/mozilla/TTS/blob/master/notebooks/CheckSpectrograms.ipynb) to find the right audio processing parameters. The best parameters are the ones with the best GL synthesis.
 1. Write your own dataset formatter in datasets/preprocess.py or format your dataset as one of the supported datasets like LJSpeech.
     - preprocessor parses the metadata file and converts a list of training samples. 
 2. If you have a dataset with a different alphabet than English Latin, you need to add your alphabet in ```utils.text.symbols```.
     - If you use phonemes for training and your language is supported [here](https://github.com/bootphon/phonemizer#supported-languages), you don't need to do that.
-3. Write your own text cleaner in ```utils.text.cleaners```. It is not always necessary expect you have a different alphabet or language specific requirements.
-    - This step is used to expand numbers, abbriviations and normalizing the text.
+3. Write your own text cleaner in ```utils.text.cleaners```. It is not always necessary to expect you have a different alphabet or language-specific requirements.
+    - This step is used to expand numbers, abbreviations and normalizing the text.
 4. Setup config.json for your dataset. Go over each parameter one by one and consider it regarding the commented explanation. 
     - 'sample_rate', 'phoneme_language' (if phoneme enabled), 'output_path', 'datasets', 'text_cleaner' are the fields you need to edit in most of the cases. 
 5. Write down your test sentences in a txt file as a sentence per line and set it in config.json ```test_sentences_file```.
@@ -31,9 +31,9 @@
     - If attention does not converge, the probabilities are;
         - Your dataset is too noisy or small.
         - Samples are too long.
-        - Batch size is too small (batch_size < 32 would be having hard time to converge)
+        - Batch size is too small (batch_size < 32 would be having a hard time to converge)
     - You can also try other attention algorithms like 'graves', 'bidirectional_decoder', 'forward_attn'.
-        - 'bidirectional_decoder' is your ultimate savior but it traines 2x slower and demands 1.5x more GPU memory.
+        - 'bidirectional_decoder' is your ultimate savior but it trains 2x slower and demands 1.5x more GPU memory.
     
 ### My model does not learn. How can I debug?
 - Go over the steps under "How can I check model performance?"
