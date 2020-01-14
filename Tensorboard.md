@@ -11,6 +11,8 @@ TTS provides quite extensive Tensorboard logging.
 * Training, validation and testing audio samples.
 * Layer wise weight and grad histograms.
 
+You can check [here](https://github.com/mozilla/TTS/issues/337) to see how a healthy training looks like.
+
 ## Loss plots
 Under '''SCALARS''' tab, you find plots showing train/validation losses, gradient-norm, epoch and iteration times.
 [TODO]
