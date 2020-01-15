@@ -1,5 +1,13 @@
+### Errors occurring with pre-trained model. How can I resolve them?
+- Make sure you use the right commit version of TTS. Each pre-trained model has its corresponding version that needs to be used. It is defined on the model table.
+- If it is still problematic, go and post your problem on https://discourse.mozilla.org/c/tts/285 . Please give as many details as possible (error message, your TTS version, your TTS model and config.json etc.)
+- If you feel like it's a bug to be fixed, then prefer Github issues with the same level of scrutiny. 
+
 ### What are the requirements of a dataset for a good TTS model?
 * https://github.com/mozilla/TTS/wiki/Dataset#what-makes-a-good-dataset
+
+### How should I choose which model to use?
+- Train first Tacotron. It is smaller and faster to experiment. If it performs poorly, try Tacotron2. 
 
 ### How can I train my own model?
 0. Check your dataset with notebooks under dataset_analysis. Use [this notebook](https://github.com/mozilla/TTS/blob/master/notebooks/CheckSpectrograms.ipynb) to find the right audio processing parameters. The best parameters are the ones with the best GL synthesis.
@@ -37,18 +45,14 @@
     
 ### My model does not learn. How can I debug?
 - Go over the steps under "How can I check model performance?"
+
 ### Attention does not align. How can I make it work?
 - Check the 4th step under "How can I check model performance?"
-### How should I choose which model to use?
-- Train first Tacotron. It is smaller and faster to train. If it performs poorly, try Tacotron2. 
+
 ### How can I test a trained model?
 - The best way is to use Benchmark notebooks.
 - You can try ```synthesize.py ```.
 - You can try our demo [server](https://github.com/mozilla/TTS/tree/master/server). It is quite limited to only demo purposes.
-### I downloaded a pre-trained model and it does not work due to a bunch of errors. What should I do?
-- Make sure you use the right commit version of TTS. Each pre-trained model has its corresponding version that needs to be used. It is defined on the model table.
-- If it is still problematic, go and post your problem on https://discourse.mozilla.org/c/tts/285 . Please give as many details as possible (error message, your TTS version, your TTS model and config.json etc.)
-- If you feel like it's a bug to be fixed, then prefer Github issues with the same level of scrutiny. 
 ### How does healthy training look on Tensorboard?
 - Check [this issue](https://github.com/mozilla/TTS/issues/337) to see an example of TB output.
 ### My model does not stop - I see "Decoder stopped with 'max_decoder_steps" - Stopnet does not work.
