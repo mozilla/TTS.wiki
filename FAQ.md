@@ -42,7 +42,17 @@
         - Batch size is too small (batch_size < 32 would be having a hard time to converge)
     - You can also try other attention algorithms like 'graves', 'bidirectional_decoder', 'forward_attn'.
         - 'bidirectional_decoder' is your ultimate savior but it trains 2x slower and demands 1.5x more GPU memory.
-    
+
+### How do I know when to stop training?
+Stop condition is a combination of multiple parameters since there is no single final performance indicator due to both teacher-forcing and subjective voice evaluation. 
+In my training, I consider following steps;
+
+- Check test audio outputs, if it does not improve more.
+- Check test attention maps, if they look diagonal
+- Check validation loss, if it converged or started to overfit.
+- If the answer is YES for all of the above, open the benchmark notebook and test checkpoints of the recent steps and see what works the best.
+- You can also experiment with inference related parameters in the notebooks to see if something improves the inference performance. (forward attention, using dropout on prenet at inference etc.) 
+
 ### My model does not learn. How can I debug?
 - Go over the steps under "How can I check model performance?"
 
