@@ -51,3 +51,8 @@
 - If you feel like it's a bug to be fixed, then prefer Github issues with the same level of scrutiny. 
 ### How does healthy training look on Tensorboard?
 - Check [this issue](https://github.com/mozilla/TTS/issues/337) to see an example of TB output.
+### My model does not stop - I see "Decoder stopped with 'max_decoder_steps" - Stopnet does not work.
+- In general, all of the above relates to the stopnet which is the part telling the network to stop inference.
+- In general, a poor stopnet relates to something else broken in your model, especially the attention module. So it is better to debug your model using the notebooks and the tensorboard outputs. 
+- You can also play with the loss weight set in train.py which tries to balance out the improportion of stopnet labels. But the default value should work fine generally.
+- Another option is to use attention weigths to decide where to stop. If you attention weights looks good, then you can check if it reaches the end of the sentence and stop the inference.
