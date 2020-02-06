@@ -8,8 +8,8 @@
 |[Tacotron-iter-108K](https://drive.google.com/open?id=1cAjRy6jB_3iwRSzkLhD6LutCTOQV28yV)| TWEB | [2810d57](https://github.com/mozilla/TTS/tree/2810d57) | [link](https://soundcloud.com/user-565970875/tweb-example-108k-iters-2810d57) | https://github.com/mozilla/TTS/issues/22 | 
 |[Tacotron-iter-185K](https://drive.google.com/open?id=1GU8WGix98WrR3ayjoiirmmbLUZzwg4n0) | LJSpeech | [branch](https://github.com/mozilla/TTS/tree/ljspeech-tacotron-iter-185K) | [link](https://soundcloud.com/user-565970875/sets/ljspeech-model-185k-iters-commit-db7f3d3) | [link](https://github.com/mozilla/TTS/issues/108) |
 |[Tacotron2-iter-260K](https://drive.google.com/open?id=1FJRjGDAqWIyZRX4CsppaIPEW8UWXCWzF)|LJSpeech|[branch](https://github.com/mozilla/TTS/tree/Tacotron2-iter-260K-824c091)|[soundcloud](https://soundcloud.com/user-565970875/ljspeech-logistic-wavernn)|[Tacotron2 + WaveRNN (Mixture of Logistic Distributions)](https://github.com/mozilla/TTS/issues/153)|
-| [Tacotron2]() | LJSpeech | [branch](https://github.com/mozilla/TTS/tree/20a6ab3) | [soon to come]() | [details](https://github.com/mozilla/TTS/issues/346) |
-| [Tacotron2 with Graves]() | LJSpeech | [branch](https://github.com/mozilla/TTS/tree/20a6ab3) | [soon to come]() | [details](https://github.com/mozilla/TTS/issues/346) |
+| [Tacotron2](https://drive.google.com/open?id=10ymOlWHutqTtfDYhIbHULn2IKDKP0O9m) | LJSpeech | [branch](https://github.com/mozilla/TTS/tree/20a6ab3) | [soon to come]() | [details](https://github.com/mozilla/TTS/issues/346) |
+| [Tacotron2 with Graves]() (soon) | LJSpeech | [branch](https://github.com/mozilla/TTS/tree/20a6ab3) | [soon to come]() | [details](https://github.com/mozilla/TTS/issues/346) |
 
 | Speaker Encoder Models |Dataset | Commit |
 | ------------- |:------:|:-----------------:|
