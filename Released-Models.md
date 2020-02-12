@@ -27,9 +27,9 @@ How to use:
 
 | Model | Dataset | Python package | nginx/uWSGI config files |
 | ----- |:-------:|:--------------:|:------------------------:|
-|Tacotron2-iter-260K| LJSpeech | [TTS-0.0.1+b6b513f-py3-none-any.whl](https://github.com/reuben/TTS/releases/download/t2-ljspeech-mold/TTS-0.0.1+b6b513f-py3-none-any.whl) | [t2-ljspeech-mold-nginx-uwsgi.zip](https://github.com/reuben/TTS/releases/download/t2-ljspeech-mold/t2-ljspeech-mold-nginx-uwsgi.zip)|
+|[Tacotron 2 + Forward Attention + PWGAN](https://github.com/mozilla/TTS/issues/345) | LJSpeech | [TTS-0.0.1+487a431-py3-none-any.whl](https://github.com/reuben/TTS/releases/download/ljspeech-fwd-attn-pwgan/TTS-0.0.1+487a431-py3-none-any.whl) | [tts-nginx-uwsgi.zip](https://github.com/reuben/TTS/releases/download/ljspeech-fwd-attn-pwgan/tts-nginx-uwsgi.zip)|
 
-The server is a Flask application. For deployment with multiple workers see the nginx/uWSGI config files also linked in the table above.
+The server is a Flask application. For deployment with multiple workers see the nginx/uWSGI config files also linked in the table above. Pass `--use_cuda 1` to use GPUs when available.
 
 ### German
 Soon...
