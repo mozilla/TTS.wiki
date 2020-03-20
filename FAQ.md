@@ -25,7 +25,7 @@
     - MultiGPU training: ```CUDA_VISIBLE_DEVICES="0,1,2" python distribute.py --config_path config.json```
         - This command uses all the GPUs given in ```CUDA_VISIBLE_DEVICES```. If you don't specify, it uses all the GPUs available.
     
-### How can I train on a different language?
+### How can I train in a different language?
 - Check steps 2, 3, 4, 5 above.
 ### How can I train multi-GPUs?
 - Check step 5 above.
@@ -68,5 +68,6 @@ In my training, I consider following steps;
 ### My model does not stop - I see "Decoder stopped with 'max_decoder_steps" - Stopnet does not work.
 - In general, all of the above relates to the stopnet which is the part telling the network to stop inference.
 - In general, a poor stopnet relates to something else broken in your model, especially the attention module. So it is better to debug your model using the notebooks and the tensorboard outputs. 
+- It might be about the silences at the beginning and the end of the audio recordings. Check ``trim_db``` value in the config file. You can find a better value for your dataset by using ```CheckSpectrogram``` notebook. If this value is too small, too much of the audio might be trimmed. If too big, then too much silence might remain and that degrades stopnet performance.  
 - You can also play with the loss weight set in train.py which tries to balance out the improportion of stopnet labels. But the default value should work fine generally.
-- Another option is to use attention weigths to decide where to stop. If you attention weights looks good, then you can check if it reaches the end of the sentence and stop the inference.
+- If nothing fixes the problem, another option is to use attention weights to decide where to stop. If your attention weights look good, then you can check if it reaches the end of the sentence and stops the inference.
