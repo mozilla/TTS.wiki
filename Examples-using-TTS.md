@@ -11,3 +11,6 @@ You can use notebooks under ```notebooks``` folder.
 [2] https://keithito.com/LJ-Speech-Dataset/ <br>
 
 **Please let us know if you like to share something here.**
+
+### Tutorials
+- [Installing TTS to Raspi](https://medium.com/@nmstoker/installing-mozilla-tts-on-a-raspberry-pi-4-e6af16459ab9) (by @nmstoker)
