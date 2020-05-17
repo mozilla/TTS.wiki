@@ -2,10 +2,18 @@ Make sure you visit [this](https://discourse.mozilla.org/t/custom-voice-tts-not-
 
 ## TTS Dataset
 TTS requires a dataset with audio files and their corresponding transcripts. The advantage of TTS architecture is that you do not need to align transcriptions with the audio since the model is able to learn the alignment itself. Some of the known open-datasets are given below.
+
+### English
 * [LJSpeech](https://keithito.com/LJ-Speech-Dataset/)
 * [Nancy](http://www.cstr.ed.ac.uk/projects/blizzard/2011/lessac_blizzard2011/)
 * [TWEB](https://www.kaggle.com/bryanpark/the-world-english-bible-speech-dataset)
 * [M-AI-Labs](https://www.caito.de/2019/01/the-m-ailabs-speech-dataset/)
+
+### Porteguese
+* [by @Edresson](https://github.com/Edresson/TTS-Portuguese-Corpus)
+
+### German
+* [by @thorstenMueller](https://github.com/thorstenMueller/deep-learning-german-tts/)
 
 ## What Makes a Good Dataset
 * **Gaussian like distribution on clip and text lengths**. So plot the distribution if clip lenghts and check if it covers enough short and long voice clips. 
