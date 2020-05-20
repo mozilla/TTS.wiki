@@ -38,10 +38,12 @@ How to use:
 
 The server is a Flask application. For deployment with multiple workers see the nginx/uWSGI config files also linked in the table above. Pass `--use_cuda 1` to use GPUs when available.
 
+<br/>
 
 ## German
 Soon...
 
+<br/>
 
 ## Portuguese
 [model details](https://github.com/mozilla/TTS/issues/160) by @Edresson
