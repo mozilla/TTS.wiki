@@ -15,6 +15,12 @@
 | ------------- |:------:|:-----------------:|
 |[Speaker-Encoder-iter25k](https://drive.google.com/open?id=1CwXxwm0qKk2lcPL_4EQDirD8XMyvHIqR)| LibriSpeech | ... | 
 
+
+| Vocoder Models |Dataset | Commit | Details |
+| -------------  |:------:|:------:|:-------:|
+|[ParallelWaveGAN](https://drive.google.com/open?id=1CwXxwm0qKk2lcPL_4EQDirD8XMyvHIqR)| LJSpeech | fca88f9 | using [this](https://github.com/erogol/ParallelWaveGAN/blob/tts/README.md) repo.|
+|[MelGAN](https://www.dropbox.com/sh/d2fusbums88s7je/AAC3OaAOIVg1LDbp0nzl7iSNa?dl=0) | LJSpeech |  [fe9c02e](https://github.com/erogol/ParallelWaveGAN/tree/fe9c02e) | using [this](https://github.com/erogol/ParallelWaveGAN/blob/tts/README.md) repo.|
+
 #### Simple packaging - self contained package that runs an HTTP API for a pre-trained TTS model
 
 How to use:
