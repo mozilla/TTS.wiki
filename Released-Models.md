@@ -22,6 +22,8 @@
 |[MelGAN](https://www.dropbox.com/sh/d2fusbums88s7je/AAC3OaAOIVg1LDbp0nzl7iSNa?dl=0) | LJSpeech |  [fe9c02e](https://github.com/erogol/ParallelWaveGAN/tree/fe9c02e) | using [this](https://github.com/erogol/ParallelWaveGAN/blob/tts/README.md) repo.|
 |[WaveRNN models](https://github.com/erogol/WaveRNN)|||go to [repo](https://github.com/erogol/WaveRNN) for the models.|
 
+<br/>
+
 ### Simple packaging - self contained package that runs an HTTP API for a pre-trained TTS model
 
 How to use:
