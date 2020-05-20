@@ -1,5 +1,5 @@
 
-### English
+## English
 | TTS Models        |Dataset | Commit            | Audio Sample  | Details |
 | ------------- |:------:|:-----------------:|:--------------|:--------|
 | [Tacotron-iter-120K](https://drive.google.com/open?id=1A5Hr6aSvfGgIiE20mBkpzyn3vvbR2APj) |LJSpeech| [bf7590](https://github.com/mozilla/TTS/tree/bf7590) | [link](https://soundcloud.com/user-565970875/sets/september-26-2018-bf7590) | Better for longer sentences |
@@ -20,8 +20,9 @@
 | -------------  |:------:|:------:|:-------:|
 |[ParallelWaveGAN](https://drive.google.com/open?id=1CwXxwm0qKk2lcPL_4EQDirD8XMyvHIqR)| LJSpeech | fca88f9 | using [this](https://github.com/erogol/ParallelWaveGAN/blob/tts/README.md) repo.|
 |[MelGAN](https://www.dropbox.com/sh/d2fusbums88s7je/AAC3OaAOIVg1LDbp0nzl7iSNa?dl=0) | LJSpeech |  [fe9c02e](https://github.com/erogol/ParallelWaveGAN/tree/fe9c02e) | using [this](https://github.com/erogol/ParallelWaveGAN/blob/tts/README.md) repo.|
+|[WaveRNN models](https://github.com/erogol/WaveRNN)|||go to [repo](https://github.com/erogol/WaveRNN) for the models.|
 
-#### Simple packaging - self contained package that runs an HTTP API for a pre-trained TTS model
+### Simple packaging - self contained package that runs an HTTP API for a pre-trained TTS model
 
 How to use:
 
@@ -37,8 +38,10 @@ How to use:
 
 The server is a Flask application. For deployment with multiple workers see the nginx/uWSGI config files also linked in the table above. Pass `--use_cuda 1` to use GPUs when available.
 
-### German
+
+## German
 Soon...
 
-### Portuguese
+
+## Portuguese
 [model details](https://github.com/mozilla/TTS/issues/160) by @Edresson
