@@ -9,7 +9,12 @@ All the TF related code stays under ```tf``` folder.
 
 In order to convert a **compatible** Torch model run the following command with the right arguments.
 
-```convert_tacotron2_torch_to_tf.py --torch_model_path /path/to/torch/model.pth.tar --config_path /path/to/model/config.json --output_path /path/to/output/tf/model```
+```console
+python convert_tacotron2_torch_to_tf.py\
+--torch_model_path /path/to/torch/model.pth.tar \
+--config_path /path/to/model/config.json\
+--output_path /path/to/output/tf/model
+```
 
 This will create a tf model file. Notice that our model format is not compatible with the official TF checkpoints. We created our custom format to match Torch checkpoints we use. Therefore, use the ```load_checkpoint``` and ```save_checkpoint``` functions provided under ```TTS.tf.generic_utils```. 
 
