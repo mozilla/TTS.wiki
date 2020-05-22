@@ -3,7 +3,9 @@ Currently, we support regular Tacotron2 model in TF 2.0. We do not support advan
 It is an initial entry point to TF 2.0 ecosystem. We plan to provide conversion functionality for any model used in Mozilla TTS, including the vocoder models.
 
 ## How to convert from Torch to TF 2.0
-All the code resides under ```tf``` folder. 
+Make sure you installed Tensorflow v2.2. It is not installed by default by Mozilla TTS.
+
+All the TF related code stays under ```tf``` folder. 
 
 In order to convert a **compatible** Torch model run the following command with the right arguments.
 
