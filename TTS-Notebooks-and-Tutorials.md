@@ -1,5 +1,5 @@
 ## CoLab Notebooks
-* [Training LJSpeech[2]](https://gist.github.com/erogol/97516ad65b44dbddb8cd694953187c5b): Basic steps to train TTS on LJSpeech
+* [Training MozillaTTS with LJSpeech[2]](https://gist.github.com/erogol/97516ad65b44dbddb8cd694953187c5b)
 * [WaveRNN + TTS](https://colab.research.google.com/github/tugstugi/dl-colab-notebooks/blob/master/notebooks/Mozilla_TTS_WaveRNN.ipynb) (by @tugstugi).
 * [PWGAN + TTS synthesis](https://colab.research.google.com/drive/1cpofjnfKSpFhiREgExENIsum4MrqxyPR): Real-time voice synthesis using ParallelWaveGAN as a vocoder. [1]
 * [MelGAN + TTS synthesis](https://colab.research.google.com/drive/1Zg9jR27Pr-ziVa0krjtdoy2dKv6whv7b): Real-time voice synthesis using MelGAN (Generator) as a vocoder. [1] 
