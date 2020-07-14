@@ -1,3 +1,5 @@
+**Please let us know if you create something new.**
+
 ## CoLab Notebooks
 * [Training MozillaTTS with LJSpeech[2]](https://gist.github.com/erogol/97516ad65b44dbddb8cd694953187c5b)
 * [WaveRNN + TTS](https://colab.research.google.com/github/tugstugi/dl-colab-notebooks/blob/master/notebooks/Mozilla_TTS_WaveRNN.ipynb) (by @tugstugi).
@@ -10,7 +12,10 @@
 
 **Please let us know if you like to share something here.**
 
-### Tutorials
+## Tutorials
 - [Installing TTS to Raspi](https://medium.com/@nmstoker/installing-mozilla-tts-on-a-raspberry-pi-4-e6af16459ab9) (by @nmstoker)
 - [Creating a Smart Assistant using MozillaTTS, DeepSpeech and RASA](https://medium.com/rasa-blog/how-to-build-a-voice-assistant-with-open-source-rasa-and-mozilla-tools-c05c4ec698c6)
 - [Installing Mozilla TTS to Ubuntu](https://www.cloudbooklet.com/install-deep-learning-based-mozilla-tts-on-ubuntu-google-cloud/)
+
+## Videos
+- [First look at Rasa Voice Interface demo](https://www.youtube.com/watch?v=C2LYAU39rA4)
