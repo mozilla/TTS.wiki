@@ -5,7 +5,7 @@
 * [WaveRNN + TTS](https://colab.research.google.com/github/tugstugi/dl-colab-notebooks/blob/master/notebooks/Mozilla_TTS_WaveRNN.ipynb) (by @tugstugi).
 * [MultiBandMelGAN + Tacotorn2(DDC)](https://colab.research.google.com/drive/1u_16ZzHjKYFn1HNVuA4Qf_i2MMFB9olY?usp=sharing): On CPU real-time speech synthesis with **PyTorch**
 * [MultiBandMelGAN + Tacotorn2(DDC) TF](https://colab.research.google.com/drive/1LgQpdbgLHjyjTxgs6LHaKH_yl0luxkhT?usp=sharing): On CPU real-time speech synthesis with **Tensorflow 2**
-* [Convering Models from PyTorch to TF and TFLite](https://colab.research.google.com/drive/1RXCK8iNY7rNZRFopCagEjJ74HBgdWUOo?usp=sharing)
+* [Converting Models from PyTorch to TF and TFLite](https://colab.research.google.com/drive/1RXCK8iNY7rNZRFopCagEjJ74HBgdWUOo?usp=sharing)
 
 [1] https://github.com/erogol/ParallelWaveGAN <br>
 [2] https://keithito.com/LJ-Speech-Dataset/ <br>
