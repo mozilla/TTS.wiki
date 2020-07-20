@@ -8,7 +8,7 @@
 |[Tacotron2-iter-260K](https://drive.google.com/open?id=1FJRjGDAqWIyZRX4CsppaIPEW8UWXCWzF)|LJSpeech|[branch](https://github.com/mozilla/TTS/tree/Tacotron2-iter-260K-824c091)|[soundcloud](https://soundcloud.com/user-565970875/ljspeech-logistic-wavernn)|[Tacotron2 + WaveRNN (Mixture of Logistic Distributions)](https://github.com/mozilla/TTS/issues/153)|
 | [Tacotron2](https://drive.google.com/open?id=10ymOlWHutqTtfDYhIbHULn2IKDKP0O9m) | LJSpeech | [branch](https://github.com/mozilla/TTS/tree/20a6ab3) | [soon to come]() | [details](https://github.com/mozilla/TTS/issues/346) |
 | [Tacotron2 with Graves]() (soon) | LJSpeech | [branch](https://github.com/mozilla/TTS/tree/20a6ab3) | [soon to come]() | [details](https://github.com/mozilla/TTS/issues/346)|
-|[Tacotron2 DDC](https://drive.google.com/drive/folders/1Y_0PcB7W6apQChXtbt6v3fAiNwVf4ER5?usp=sharing)| LJSpeech | [branch](https://github.com/mozilla/TTS/tree/72a6ac5) | [voice samples](https://erogol.github.io/ddc-samples/) | Trained with DDC and includes PyTorch, Tensorflow and TFLite models. Check [Colab notebooks](https://github.com/mozilla/TTS/wiki/TTS-Notebooks-and-Tutorials) or [`notebooks`](https://github.com/mozilla/TTS/tree/master/notebooks) folder.|
+|[Tacotron2 DDC](https://drive.google.com/drive/folders/1Y_0PcB7W6apQChXtbt6v3fAiNwVf4ER5?usp=sharing)| LJSpeech | [72a6ac5](https://github.com/mozilla/TTS/tree/72a6ac5) | [voice samples](https://erogol.github.io/ddc-samples/) | Trained with DDC and includes PyTorch, Tensorflow and TFLite models. Check [Colab notebooks](https://github.com/mozilla/TTS/wiki/TTS-Notebooks-and-Tutorials) or [`notebooks`](https://github.com/mozilla/TTS/tree/master/notebooks) folder.|
 
 
 | Speaker Encoder Models |Dataset | Commit |
@@ -18,8 +18,8 @@
 
 | Vocoder Models |Dataset | Commit | Details |
 | -------------  |:------:|:------:|:-------|
-|[ParallelWaveGAN](https://drive.google.com/drive/folders/1Mnr6pjls5GCNoEB1sXseyC-WLcvnByXE)| LJSpeech | 72a6ac5 | Trained using `TTS.vocoder`. It produces better results than MelGAN model but it is slightly slower. Check [`notebooks`](https://github.com/mozilla/TTS/tree/master/notebooks) for testing.|
-|[MultiBand-MelGAN](https://drive.google.com/drive/folders/1XeRT0q4zm5gjERJqwmX5w84pMrD00cKD?usp=sharing)| LJSpeech | 72a6ac5 | Trained using `TTS.vocoder`. It is the fastest vocoder model. Check [`notebooks`](https://github.com/mozilla/TTS/tree/master/notebooks) for testing.|
+|[ParallelWaveGAN](https://drive.google.com/drive/folders/1Mnr6pjls5GCNoEB1sXseyC-WLcvnByXE)| LJSpeech | 72a6ac5| Trained using `TTS.vocoder`. It produces better results than MelGAN model but it is slightly slower. Check [`notebooks`](https://github.com/mozilla/TTS/tree/master/notebooks) for testing.|
+|[MultiBand-MelGAN](https://drive.google.com/drive/folders/1XeRT0q4zm5gjERJqwmX5w84pMrD00cKD?usp=sharing)| LJSpeech | 72a6ac5| Trained using `TTS.vocoder`. It is the fastest vocoder model. Check [`notebooks`](https://github.com/mozilla/TTS/tree/master/notebooks) for testing.|
 |[WaveRNN models](https://github.com/erogol/WaveRNN)|||go to [repo](https://github.com/erogol/WaveRNN) for the models. (Soon to be deprecated)|
 
 <br/>
