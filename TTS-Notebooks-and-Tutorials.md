@@ -10,6 +10,9 @@
 [1] https://github.com/erogol/ParallelWaveGAN <br>
 [2] https://keithito.com/LJ-Speech-Dataset/ <br>
 
+## External Repositories
+- [Mozilla TTS Docker image](https://github.com/synesthesiam/docker-mozillatts) by @synesthesiam
+
 ## Tutorials
 - [Installing TTS to Raspi](https://medium.com/@nmstoker/installing-mozilla-tts-on-a-raspberry-pi-4-e6af16459ab9) (by @nmstoker)
 - [Creating a Smart Assistant using MozillaTTS, DeepSpeech and RASA](https://medium.com/rasa-blog/how-to-build-a-voice-assistant-with-open-source-rasa-and-mozilla-tools-c05c4ec698c6)
