@@ -7,7 +7,7 @@
 * [MultiBandMelGAN + Tacotorn2(DDC) TF](https://colab.research.google.com/drive/1LgQpdbgLHjyjTxgs6LHaKH_yl0luxkhT?usp=sharing): On CPU real-time speech synthesis with **Tensorflow 2**
 * [Converting Models from PyTorch to TF and TFLite](https://colab.research.google.com/drive/1RXCK8iNY7rNZRFopCagEjJ74HBgdWUOo?usp=sharing)
 * [Multi-Speaker TTS with Speaker Encoder](https://colab.research.google.com/drive/1OX2jtyxmeFt7kRO65QgPy65ku6HWUrFK?usp=sharing) by (@[Edresson](https://github.com/Edresson))
-* [Multi-Speaker TTS with GST](https://colab.research.google.com/drive/1JX29gDcsPHx5HlbwNkpHnPQkhhrSvrji?usp=sharing) by (@[Edresson](https://github.com/Edresson))
+* [Multi-Speaker TTS with GST](https://colab.research.google.com/drive/1Gtt9EV1fFzuKbOdqUrLuAMuxBaot5v4F?usp=sharing) by (@[Edresson](https://github.com/Edresson))
 
 [1] https://github.com/erogol/ParallelWaveGAN <br>
 [2] https://keithito.com/LJ-Speech-Dataset/ <br>
