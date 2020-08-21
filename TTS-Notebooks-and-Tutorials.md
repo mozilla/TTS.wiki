@@ -2,12 +2,13 @@
 
 ## CoLab Notebooks
 * [Training MozillaTTS with LJSpeech[2]](https://gist.github.com/erogol/97516ad65b44dbddb8cd694953187c5b)
-* [WaveRNN + TTS](https://colab.research.google.com/github/tugstugi/dl-colab-notebooks/blob/master/notebooks/Mozilla_TTS_WaveRNN.ipynb) (by @tugstugi).
-* [MultiBandMelGAN + Tacotorn2(DDC)](https://colab.research.google.com/drive/1u_16ZzHjKYFn1HNVuA4Qf_i2MMFB9olY?usp=sharing): On CPU real-time speech synthesis with **PyTorch**
-* [MultiBandMelGAN + Tacotorn2(DDC) TF](https://colab.research.google.com/drive/1LgQpdbgLHjyjTxgs6LHaKH_yl0luxkhT?usp=sharing): On CPU real-time speech synthesis with **Tensorflow 2**
+* English - [LJSpeech + WaveRNN + TTS](https://colab.research.google.com/github/tugstugi/dl-colab-notebooks/blob/master/notebooks/Mozilla_TTS_WaveRNN.ipynb) (by @tugstugi).
+* English - [LJSpeech + MultiBandMelGAN + Tacotorn2(DDC)](https://colab.research.google.com/drive/1u_16ZzHjKYFn1HNVuA4Qf_i2MMFB9olY?usp=sharing): On CPU real-time speech synthesis with **PyTorch**
+* English - [LJSpeech + MultiBandMelGAN + Tacotorn2(DDC) TF](https://colab.research.google.com/drive/1LgQpdbgLHjyjTxgs6LHaKH_yl0luxkhT?usp=sharing): On CPU real-time speech synthesis with **Tensorflow 2**
 * [Converting Models from PyTorch to TF and TFLite](https://colab.research.google.com/drive/1RXCK8iNY7rNZRFopCagEjJ74HBgdWUOo?usp=sharing)
-* [Multi-Speaker TTS with Speaker Encoder](https://colab.research.google.com/drive/1OX2jtyxmeFt7kRO65QgPy65ku6HWUrFK?usp=sharing) by (@[Edresson](https://github.com/Edresson))
-* [Multi-Speaker TTS with GST](https://colab.research.google.com/drive/1Gtt9EV1fFzuKbOdqUrLuAMuxBaot5v4F?usp=sharing) by (@[Edresson](https://github.com/Edresson))
+* English - [Multi-Speaker TTS with Speaker Encoder](https://colab.research.google.com/drive/1OX2jtyxmeFt7kRO65QgPy65ku6HWUrFK?usp=sharing) by (@[Edresson](https://github.com/Edresson))
+* English - [Multi-Speaker TTS with GST](https://colab.research.google.com/drive/1Gtt9EV1fFzuKbOdqUrLuAMuxBaot5v4F?usp=sharing) by (@[Edresson](https://github.com/Edresson))
+* German - [Thorsten_DE + MultiBandMelGAN + Tacotorn2(DDC)](https://colab.research.google.com/drive/1SPl226SwzrfMZltrVagIXya_ax4CsMh-?usp=sharing)
 
 [1] https://github.com/erogol/ParallelWaveGAN <br>
 [2] https://keithito.com/LJ-Speech-Dataset/ <br>
