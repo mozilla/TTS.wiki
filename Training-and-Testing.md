@@ -27,6 +27,30 @@ Note that `CUDA_VISIBLE_DEVICES` environment variable defines GPU(s) you like to
 ## Inspecting Training
 Throughout the training, there are different ways to inspect the model performance. On the terminal, you see basic model stats like loss values, step times, gradient norms, etc. However, the best way is to use [Tensorboard](https://github.com/mozilla/TTS/wiki/Tensorboard). If you enable validation iteration (```run_eval``` in config.json), the best way to see your model training is to follow validation losses. The second important indicator is attention alignment. The third and best indicator is to listen to synthesized audios. Keep in mind that all other audio examples, except test audios, are synthesized with teacher forcing. Therefore, test audios are the best performance indicators for real-life model performance.
 
+You can also watch console logs for training. You'll see something like this;
+
+```
+ | > decoder_loss:  # decoder output loss (before postnet)
+ | > postnet_loss:  # postnet output(final model output) loss
+ | > stopnet_loss:  # stop token prediction loss. It defines performance of the model to predict the end of the decoder iterations.
+ | > ga_loss:       # guided attention loss. It defines how diagonal attention alignment is. (If Guided Attention is enabled).
+ | > loss:          # total loss
+ | > align_error:   # alignment error compared to the fully diagonal alignment. 
+ | > avg_spec_length:   # average spectrogram length of the previous batch.
+ | > avg_text_length:   # average text length of the previous batch.
+ | > step_time:         # step time of the prev. batch.
+ | > loader_time:       # loader time delay to load the previous batch.
+ | > current_lr:        # current learning rate.
+
+–> EVAL PERFORMANCE
+ | > avg_decoder_loss:   # average decoder loss of evaluation phase.
+ | > avg_postnet_loss:   # average postnet loss of evaluation phase. IMPORTANT!! This defines the quality of the generated spectrograms. 
+ | > avg_stopnet_loss:   # average stopnet loss of evaluation phase. 
+ | > avg_ga_loss:        # average guided attention loss. (If Guided Attention is enabled). 
+ | > avg_loss:           # average total loss.
+ | > avg_align_error:    # average alignment error.  IMPORTANT!! It measures the quality of the attention alignment assuming that the more diagonal the better.
+```
+
 ## Stopping Training
 Stop the training, if your model starts to overfit (validation loss increases as training loss stays the same or decreases). Sometimes, the attention module overfits as well without noticing from the loss values. It is observed when the attention alignment is misaligned at test examples but train and validation examples. If your final model does not work well at this stage, you can retrain the model with higher weight decay, larger dataset, or bigger dropout rate.
 
