@@ -7,11 +7,13 @@
 |[Tacotron2 DDC](https://drive.google.com/drive/folders/1Y_0PcB7W6apQChXtbt6v3fAiNwVf4ER5?usp=sharing)| LJSpeech | [72a6ac5](https://github.com/mozilla/TTS/tree/72a6ac5) | [voice samples](https://erogol.github.io/ddc-samples/) | Trained with DDC and includes PyTorch, Tensorflow and TFLite models. Check [Colab notebooks](https://github.com/mozilla/TTS/wiki/TTS-Notebooks-and-Tutorials) or [`notebooks`](https://github.com/mozilla/TTS/tree/master/notebooks) folder.|
 |[Glow-TTS](https://drive.google.com/drive/folders/1gsjRYx4rdSHmyUjgHl1xkP0QRkteC03p?usp=sharing)| LJSpeech | [08394e4](https://github.com/mozilla/TTS/tree/08394e4) | --- | |
 
+<br>
 
 | Speaker Encoder Models |Dataset | Commit |
 | ------------- |:------:|:-----------------:|
 |[Speaker-Encoder-iter25k](https://drive.google.com/open?id=1CwXxwm0qKk2lcPL_4EQDirD8XMyvHIqR)| LibriSpeech | ... | 
 
+<br>
 
 | Vocoder Models |Dataset | Commit | Details |
 | :-------------  |:------:|:------:|:-------|
