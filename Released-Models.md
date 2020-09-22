@@ -2,10 +2,10 @@
 ## English
 | TTS Models        |Dataset | Commit            | Audio Sample  | Details |
 | ------------- |:------:|:-----------------:|:--------------|:--------|
-| [Tacotron2](https://drive.google.com/open?id=10ymOlWHutqTtfDYhIbHULn2IKDKP0O9m) | LJSpeech | [branch](https://github.com/mozilla/TTS/tree/20a6ab3) |  --- | [details](https://github.com/mozilla/TTS/issues/346) |
-| [Tacotron2 with Graves]() (soon) | LJSpeech | [branch](https://github.com/mozilla/TTS/tree/20a6ab3) | --- | [details](https://github.com/mozilla/TTS/issues/346)|
+| [Tacotron2](https://drive.google.com/open?id=10ymOlWHutqTtfDYhIbHULn2IKDKP0O9m) | LJSpeech | [branch](https://github.com/mozilla/TTS/tree/20a6ab3) |  --- | [Details](https://github.com/mozilla/TTS/issues/346) |
+| [Tacotron2 with Graves]() (soon) | LJSpeech | [branch](https://github.com/mozilla/TTS/tree/20a6ab3) | --- | [Details](https://github.com/mozilla/TTS/issues/346)|
 |[Tacotron2 DDC](https://drive.google.com/drive/folders/1Y_0PcB7W6apQChXtbt6v3fAiNwVf4ER5?usp=sharing)| LJSpeech | [72a6ac5](https://github.com/mozilla/TTS/tree/72a6ac5) | [voice samples](https://erogol.github.io/ddc-samples/) | Trained with DDC and includes PyTorch, Tensorflow and TFLite models. Check [Colab notebooks](https://github.com/mozilla/TTS/wiki/TTS-Notebooks-and-Tutorials) or [`notebooks`](https://github.com/mozilla/TTS/tree/master/notebooks) folder.|
-|[Glow-TTS](https://drive.google.com/drive/folders/1gsjRYx4rdSHmyUjgHl1xkP0QRkteC03p?usp=sharing)| LJSpeech | [08394e4](https://github.com/mozilla/TTS/tree/08394e4) | --- | |
+|[Glow-TTS](https://drive.google.com/drive/folders/1gsjRYx4rdSHmyUjgHl1xkP0QRkteC03p?usp=sharing)| LJSpeech | [08394e4](https://github.com/mozilla/TTS/tree/08394e4) | --- | [Details](https://github.com/mozilla/TTS/issues/500#issuecomment-696470485). Sample [notebook](https://colab.research.google.com/drive/1NC4eQJFvVEqD8L4Rd8CVK25_Z-ypaBHD?usp=sharing)|
 
 <br>
 
