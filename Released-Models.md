@@ -43,7 +43,7 @@ The server is a Flask application. For deployment with multiple workers see the 
 <br/>
 
 ## German
-Soon...
+[German Model Colab Example](https://colab.research.google.com/drive/1SPl226SwzrfMZltrVagIXya_ax4CsMh-?usp=sharing)
 
 <br/>
 
