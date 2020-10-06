@@ -43,6 +43,14 @@ The server is a Flask application. For deployment with multiple workers see the 
 
 <br/>
 
+## Spanish
+
+| TTS Models        |Dataset | Commit            | Audio Sample  | Details |
+| ------------- |:------:|:-----------------:|:--------------|:--------|
+| [Tacotron2](https://colab.research.google.com/drive/1u_16ZzHjKYFn1HNVuA4Qf_i2MMFB9olY?usp=sharing) | MAI-Labs | [48a40c4](https://github.com/mozilla/TTS/tree/48a40c4) |  --- | Model [Details](https://github.com/mozilla/TTS/issues/346) and [Colab Notebook.](https://colab.research.google.com/drive/1u_16ZzHjKYFn1HNVuA4Qf_i2MMFB9olY?usp=sharing) |
+
+<br/>
+
 ## German
 [German Model Colab Example](https://colab.research.google.com/drive/1SPl226SwzrfMZltrVagIXya_ax4CsMh-?usp=sharing)
 
