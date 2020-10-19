@@ -3,7 +3,7 @@
 ## CoLab Notebooks
 * [Training MozillaTTS with LJSpeech[2]](https://gist.github.com/erogol/97516ad65b44dbddb8cd694953187c5b)
 * English - [LJSpeech + WaveRNN + TTS](https://colab.research.google.com/github/tugstugi/dl-colab-notebooks/blob/master/notebooks/Mozilla_TTS_WaveRNN.ipynb) (by @tugstugi).
-* English - [LJSpeech + MultiBandMelGAN + Tacotorn2(DDC)](https://colab.research.google.com/drive/1u_16ZzHjKYFn1HNVuA4Qf_i2MMFB9olY?usp=sharing): On CPU real-time speech synthesis with **PyTorch**
+* English - [LJSpeech + MultiBandMelGAN + Tacotorn2(DDC)](https://colab.research.google.com/drive/1tKHSI20kRlOL0PSA8mCVJQIrgRIswg0F?usp=sharing): On CPU real-time speech synthesis with **PyTorch**
 * English - [LJSpeech + MultiBandMelGAN + Tacotorn2(DDC) TF](https://colab.research.google.com/drive/1LgQpdbgLHjyjTxgs6LHaKH_yl0luxkhT?usp=sharing): On CPU real-time speech synthesis with **Tensorflow 2**
 * [Converting Models from PyTorch to TF and TFLite](https://colab.research.google.com/drive/1RXCK8iNY7rNZRFopCagEjJ74HBgdWUOo?usp=sharing)
 * English - [Multi-Speaker TTS with Speaker Encoder](https://colab.research.google.com/drive/1OX2jtyxmeFt7kRO65QgPy65ku6HWUrFK?usp=sharing) by (@[Edresson](https://github.com/Edresson))
