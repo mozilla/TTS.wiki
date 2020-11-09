@@ -23,10 +23,11 @@
 |[Multi-Band MelGAN](https://drive.google.com/drive/folders/1XeRT0q4zm5gjERJqwmX5w84pMrD00cKD?usp=sharing)| LJSpeech | 72a6ac5| Trained using `TTS.vocoder`. It is the fastest vocoder model. Check [`notebooks`](https://github.com/mozilla/TTS/tree/master/notebooks) for testing.|
 |[WaveRNN models](https://github.com/erogol/WaveRNN)|||go to [repo](https://github.com/erogol/WaveRNN) for the models. (Soon to be deprecated)|
 |[Full-Band MelGAN](https://drive.google.com/drive/folders/1LKAKOWqtUpiWr2Go3j5DFEFpUoQbW24C?usp=sharing)|LibriTTS|c514628|Trained using ```TTS.vocoder```. Generic vocoder that can sample any voice. Sampling rate 24Khz. To use with a different sampling rate follow this [issue](https://github.com/mozilla/TTS/issues/520).|
+|[Universal WaveGrad]()|LibriTTS|[2136433](https://github.com/mozilla/TTS/tree/2136433)|Trained using `TTS.vocoder`. Generic vocoder that can sample any voice. Original Sampling rate 24Khz. To use with a different sampling rate follow this [issue](https://github.com/mozilla/TTS/issues/520).|
 
 <br/>
 
-### Simple packaging - self contained package that runs an HTTP API for a pre-trained TTS model
+### Simple packaging - self-contained package that runs an HTTP API for a pre-trained TTS model
 
 How to use:
 
