@@ -10,6 +10,7 @@
 * English - [Multi-Speaker TTS with GST](https://colab.research.google.com/drive/1Gtt9EV1fFzuKbOdqUrLuAMuxBaot5v4F?usp=sharing) by (@[Edresson](https://github.com/Edresson))
 * German - [Thorsten_DE + MultiBandMelGAN + Tacotorn2(DDC)](https://colab.research.google.com/drive/1SPl226SwzrfMZltrVagIXya_ax4CsMh-?usp=sharing)
 * English - [LJSpeech + Universal FullBand-MelGAN + GlowTTS](https://colab.research.google.com/drive/1NC4eQJFvVEqD8L4Rd8CVK25_Z-ypaBHD?usp=sharing)
+* English - [Multi-Speaker TTS - VCTK + WaveGrad + TacotronDDC](https://colab.research.google.com/drive/1-xI9HiG5B-APnwe7KQwtOBPp1gggg-jZ?usp=sharing)
 
 [1] https://github.com/erogol/ParallelWaveGAN <br>
 [2] https://keithito.com/LJ-Speech-Dataset/ <br>
