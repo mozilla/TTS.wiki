@@ -7,12 +7,14 @@
 |[Tacotron2 DDC](https://drive.google.com/drive/folders/1Y_0PcB7W6apQChXtbt6v3fAiNwVf4ER5?usp=sharing)| LJSpeech | [72a6ac5](https://github.com/mozilla/TTS/tree/72a6ac5) | [voice samples](https://erogol.github.io/ddc-samples/) | Trained with DDC and includes PyTorch, Tensorflow and TFLite models. Check [Colab notebooks](https://github.com/mozilla/TTS/wiki/TTS-Notebooks-and-Tutorials) or [`notebooks`](https://github.com/mozilla/TTS/tree/master/notebooks) folder.|
 |[Glow-TTS](https://drive.google.com/drive/folders/1gsjRYx4rdSHmyUjgHl1xkP0QRkteC03p?usp=sharing)| LJSpeech | [08394e4](https://github.com/mozilla/TTS/tree/08394e4) | --- | [Details](https://github.com/mozilla/TTS/issues/500#issuecomment-696470485). Sample [notebook](https://colab.research.google.com/drive/1NC4eQJFvVEqD8L4Rd8CVK25_Z-ypaBHD?usp=sharing)|
 |[Multi-Speaker-Tacotron2](https://drive.google.com/drive/folders/1wGpFgHBHahgCgUrmjxpjK80Reb1Uh5V_?usp=sharing)|VCTK|[4873601](https://github.com/mozilla/TTS/tree/4873601)| -- | Sample [notebook](https://colab.research.google.com/drive/1t0TFC3vqU1nFow5p5FTPjtkT6rFJOSsB?usp=sharing)|
+|[Multi-Speaker-Tacotron2 DDC](https://drive.google.com/drive/folders/1HggGhpYszc4H2fmbxfMM4wCAMNaUKdQH?usp=sharing)|VCTK|[2136433](https://github.com/mozilla/TTS/tree/2136433)| -- | Sample [notebook](https://colab.research.google.com/drive/1-xI9HiG5B-APnwe7KQwtOBPp1gggg-jZ?usp=sharing)|
 
 <br>
 
 | Speaker Encoder Models |Dataset | Commit |
 | ------------- |:------:|:-----------------:|
 |[Speaker-Encoder-iter25k](https://drive.google.com/open?id=1CwXxwm0qKk2lcPL_4EQDirD8XMyvHIqR)| LibriSpeech | ... | 
+|[Speaker-Encoder](https://drive.google.com/drive/folders/15oeBYf6Qn1edONkVLXe82MzdIi3O_9m3?usp=sharing) by [@mueller91](https://github.com/mueller91) | LibriTTS + VCTK + VoxCeleb + CommonVoice| ... |
 
 <br>
 
