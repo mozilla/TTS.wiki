@@ -12,9 +12,6 @@
 * English - [LJSpeech + Universal FullBand-MelGAN + GlowTTS](https://colab.research.google.com/drive/1NC4eQJFvVEqD8L4Rd8CVK25_Z-ypaBHD?usp=sharing)
 * English - [Multi-Speaker TTS - VCTK + WaveGrad + TacotronDDC](https://colab.research.google.com/drive/1-xI9HiG5B-APnwe7KQwtOBPp1gggg-jZ?usp=sharing)
 
-[1] https://github.com/erogol/ParallelWaveGAN <br>
-[2] https://keithito.com/LJ-Speech-Dataset/ <br>
-
 ## External Repositories
 - [Mozilla TTS Docker image](https://github.com/synesthesiam/docker-mozillatts) by @synesthesiam
 
