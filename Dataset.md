@@ -9,7 +9,7 @@ TTS requires a dataset with audio files and their corresponding transcripts. The
 * [TWEB](https://www.kaggle.com/bryanpark/the-world-english-bible-speech-dataset)
 * [M-AI-Labs](https://www.caito.de/2019/01/the-m-ailabs-speech-dataset/)
 
-### Porteguese
+### Portuguese
 * [by @Edresson](https://github.com/Edresson/TTS-Portuguese-Corpus)
 
 ### German
