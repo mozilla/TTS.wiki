@@ -9,7 +9,7 @@ Based on [user study](https://ttschoice.github.io/), TTS is able to achieve on p
 
 The general architecture we use comprises two separate deep neural networks. The first network computes acoustic features from given text input. The second network produces the voice from the computed acoustic features. We call the first model "text2feat" and the second "vocoder".
 
-TTS also servers a Speaker Encoder model that can be used for computing speaker embedding vectors for various of purposes including speaker verification, speaker indentificatoin, multi-speaker text-to-speech models. 
+TTS also servers a Speaker Encoder model that can be used for computing speaker embedding vectors for various purposes including speaker verification, speaker identification, multi-speaker text-to-speech models. 
 
 Currently, we implemented the following methods and models.
 
