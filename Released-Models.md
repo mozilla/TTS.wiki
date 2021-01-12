@@ -8,6 +8,7 @@
 |[Multi-Speaker-Tacotron2](https://drive.google.com/drive/folders/1wGpFgHBHahgCgUrmjxpjK80Reb1Uh5V_?usp=sharing)|VCTK|[4873601](https://github.com/mozilla/TTS/tree/4873601)| [Colab notebook](https://colab.research.google.com/drive/1t0TFC3vqU1nFow5p5FTPjtkT6rFJOSsB?usp=sharing) | Multi-Speaker TTS model with Tacotron2/ |
 |[Multi-Speaker-Tacotron2 DDC](https://drive.google.com/drive/folders/1HggGhpYszc4H2fmbxfMM4wCAMNaUKdQH?usp=sharing)|VCTK|[2136433](https://github.com/mozilla/TTS/tree/2136433)| [Colab notebook](https://colab.research.google.com/drive/1-xI9HiG5B-APnwe7KQwtOBPp1gggg-jZ?usp=sharing) | Multi-Speaker TTS model with Tacotron2 and Double Decoder Consistency. |
 |[Tacotron2 with Dynamic Conv Attention](https://drive.google.com/file/d/1qevpGRVHPmzfiRBNuugLMX62x1k7B5vK/view?usp=sharing)| LJSpeech | [4132240](https://github.com/mozilla/TTS/tree/4132240)| [Colab notebook](https://colab.research.google.com/drive/1uV2CD1hWx5FGUrcIQjdZfI717AMj8-kP?usp=sharing) | Tacotron2 with Dynamic Convolutional Attention. |
+|[Glow-TTS](https://drive.google.com/drive/folders/1zDI4MNy7g0EEzj8ln6e5e333R7Th-uHS?usp=sharing)|LJSpeech|[4132240](https://github.com/mozilla/TTS/tree/4132240)|[Colab notebook](https://colab.research.google.com/drive/1NC4eQJFvVEqD8L4Rd8CVK25_Z-ypaBHD?usp=sharing)| Glow-TTS as in the paper.|
 
 <br>
 
