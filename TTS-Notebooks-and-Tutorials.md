@@ -13,6 +13,7 @@
 * English - [Multi-Speaker TTS - VCTK + WaveGrad + TacotronDDC](https://colab.research.google.com/drive/1-xI9HiG5B-APnwe7KQwtOBPp1gggg-jZ?usp=sharing)
 * English - [LJSpeech - Tacotron2 with Dynamic Convolutional Attention and Universal Fullband-MelGAN](https://colab.research.google.com/drive/1uV2CD1hWx5FGUrcIQjdZfI717AMj8-kP?usp=sharing)
 * English - [LJSpeech - Glow-TTS (as in the paper) - MultiBand-MelGAN](https://colab.research.google.com/drive/1NC4eQJFvVEqD8L4Rd8CVK25_Z-ypaBHD?usp=sharing)
+* [Using TorchHub for TTS](https://colab.research.google.com/drive/1iAe7ZdxjUIuN6V4ooaCt0fACEGKEn7HW?usp=sharing)
 
 ## External Repositories
 - [Mozilla TTS Docker image](https://github.com/synesthesiam/docker-mozillatts) by @synesthesiam
