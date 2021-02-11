@@ -15,6 +15,7 @@
 * English - [LJSpeech - Glow-TTS (as in the paper) - MultiBand-MelGAN](https://colab.research.google.com/drive/1NC4eQJFvVEqD8L4Rd8CVK25_Z-ypaBHD?usp=sharing)
 * [Using TorchHub for TTS](https://colab.research.google.com/drive/1iAe7ZdxjUIuN6V4ooaCt0fACEGKEn7HW?usp=sharing)
 * French - [Tacotron2 DDC with Universal FullBand-MelGAN](https://colab.research.google.com/drive/16T5avz3zOUNcIbF_dwfxnkZDENowx-tZ?usp=sharing)
+* Spanish - [Tacotron2 DDC with Universal FullBand-MelGAN](https://colab.research.google.com/drive/1u_16ZzHjKYFn1HNVuA4Qf_i2MMFB9olY?usp=sharing)
 
 ## External Repositories
 - [Mozilla TTS Docker image](https://github.com/synesthesiam/docker-mozillatts) by @synesthesiam
